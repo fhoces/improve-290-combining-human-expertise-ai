@@ -1,0 +1,11 @@
+Table 1: 60 of 60 cells equal
+Table C.6: 108 of 108 cells equal
+Table C.7: 53 of 54 cells equal
+Table C.8: 36 of 36 cells equal
+Table C.9: 45 of 45 cells equal
+Table C.10: 114 of 114 cells equal
+Table C.11: 108 of 108 cells equal
+All tables: 524 of 525 cells equal
+  differs: Table C.7, Observations, column 5: printed 41917, run 41919
+Text, clinical history on the deviation from the standard, percent: printed 4.0, run 4.0: equal
+Text, AI on the deviation from the AI, percent: printed 18.3, run 18.3: equal

@@ -1,0 +1,7 @@
+observations 41920, radiologists 227, patients 324
+deviation from AI
+  no small-sample factor AI -0.039873 (0.003496); CH -0.001467 (0.002330); AI x CH 0.002177 (0.002974); control 0.212444 (0.006450)
+  small-sample factor AI -0.039873 (0.003506); CH -0.001467 (0.002339); AI x CH 0.002177 (0.002986); control 0.212444 (0.006463)
+deviation from the diagnostic standard
+  no small-sample factor AI 0.002685 (0.004344); CH -0.009104 (0.003935); AI x CH 0.001365 (0.005112); control 0.226022 (0.009983)
+  small-sample factor AI 0.002685 (0.004357); CH -0.009104 (0.003949); AI x CH 0.001365 (0.005130); control 0.226022 (0.010002)

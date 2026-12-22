@@ -1,0 +1,28 @@
+1. The posted file
+rows 2717728, columns 43, sessions 336; without practice and standard-setting reads 2179840
+passed  the diagnostic standard is the mean of five reads that the file holds, for every case and pathology
+passed    its mean and its yes or no value, computed again, equal the posted columns in all rows
+passed  the 41,920 rows of the main table: no missing report, AI prediction or standard, all shown to the reader
+main numbers with the standard computed from the reads: AI 0.002685, CH -0.009104, AI x CH 0.001365, control mean 0.226022
+2. The cleaned file
+passed  no row dropped, order of the posted file kept
+passed  columns that must not change
+passed  the radiologist code is one to one with the radiologist
+passed  extreme values of active_time: 108966 rows in each tail, limits 30 and 420
+passed  extreme values of num_clicks: 108966 rows in each tail, limits 8 and 102
+passed  bins of the AI's report
+passed  confident standard and lower cutoff
+passed  incentive
+passed  session codes
+3. The two other files
+passed  report without AI, conditions NIN_NAI and NIN_AI: 593840 rows, every read has its pair
+passed  report without AI, conditions IN_NAI and IN_AI: 593840 rows, every read has its pair
+passed  first condition of each radiologist
+4. The calibrated reports: Table C.7, column 5, under three rules for the rows the logit drops
+passed  every one of the 454 cells has a positive case and a negative case
+passed  the fitted reports equal those of statsmodels, cell by cell
+  as built: 41919 rows; ai -0.000272 (0.003041); ch -0.002163 (0.002794); ai_ch -0.000944 (0.003706); control 0.187092 (0.009733)
+  within each cell: 41917 rows; ai -0.000254 (0.003039); ch -0.002145 (0.002793); ai_ch -0.000980 (0.003705); control 0.187092 (0.009733)
+  none dropped: 41920 rows; ai -0.000272 (0.003041); ch -0.002180 (0.002793); ai_ch -0.000926 (0.003703); control 0.187092 (0.009733)
+passed  the three rules give the same estimates and errors at the printed digits
+all passed

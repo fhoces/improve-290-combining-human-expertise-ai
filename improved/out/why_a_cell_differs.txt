@@ -1,0 +1,13 @@
+1. Order of the rows: errors of Table C.6, column 4, and Wald statistic of Table C.11, column 1 (printed 3.56, 0.61)
+   row order of the run               se(AI) 0.004347  se(CH) 0.003938  Wald 3.5563  p 0.6149
+   20 random row orders, lowest       se(AI) 0.004339  se(CH) 0.003927  Wald 3.5509  p 0.6138
+   20 random row orders, highest      se(AI) 0.004352  se(CH) 0.003942  Wald 3.5638  p 0.6157
+   random orders whose Wald statistic prints as 3.56: 11 of 20
+   same, cluster codes in 64 bits     se(AI) 0.004344  se(CH) 0.003935  Wald 3.5556  p 0.6150
+   same in 64 bits, a random order    se(AI) 0.004344  se(CH) 0.003935  Wald 3.5556  p 0.6150
+2. Table C.7, column 5 (printed 41917 rows)
+   rows with a report above zero where the outcome never varies within own radiologist and pathology: 3
+                                                 nunique  size
+radid          pathology                                      
+advtele_ie1b65 34_cardiomediastinal_abnormality        1     1
+advtele_iicn04 2_airspace_opacity                      1     2

@@ -1,0 +1,11 @@
+--- a/analysis/treatment_effects/master.py
++++ b/analysis/treatment_effects/master.py
+@@ -539,7 +539,7 @@
+         # Stata cleaner
+         print("Running Stata cleaner...")
+         dofile = Path(os.path.join(os.path.dirname(os.path.abspath(__file__)), "clean/load_clean.do")).resolve()
+-        cmd = ["stata-mp", "-b", "do", str(dofile)]
++        cmd = [sys.executable, os.environ["LOAD_CLEAN_PY"]]  # Python translation of load_clean.do
+         rc = subprocess.call(cmd)
+         if rc != 0:
+             sys.exit(f"Stata exited with code {rc}")
